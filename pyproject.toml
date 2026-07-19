@@ -44,6 +44,11 @@ full = [
     "beautifulsoup4>=4.12.0",
     "sentence-transformers>=2.2.0",
 ]
+# Optional broker SDK for the paper-trading runbook (runbooks/paper_trading).
+# Not a core dependency: quantmind itself never imports it.
+alpaca = [
+    "alpaca-py>=0.33",
+]
 
 [tool.setuptools.packages.find]
 where = ["."]
